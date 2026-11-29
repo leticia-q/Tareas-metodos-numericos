@@ -90,3 +90,6 @@ $$\vec{v}^TX^TX\vec{v}>0$$
 
 y, por lo tanto, $X^TX$ es positiva definida.
 """
+
+# Nota: 7.0
+# Base: 1/1; funcionamiento: 4/4; comentarios: 1/1; claridad: 1/1.
